@@ -27,7 +27,7 @@ Clone the repository and install the dependencies:
 
 Create a file named .env in the root directory and add your API key:
 
-   GEMINI_API_KEY=your_actual_api_key_here   
+       GEMINI_API_KEY=your_actual_api_key_here   
 
 ### 4\. Run the Application
 
