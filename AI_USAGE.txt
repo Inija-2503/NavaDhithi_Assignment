@@ -1,0 +1,9 @@
+Usage Documentation of AI Model
+This project was developed with the assistance of Gemini. My approach focused on using AI as a technical peer to accelerate development while I handled the core logic integration.
+•	Logic Implementation: Gemini helped generate the boilerplate for the Google Generative AI SDK connection and the structured API route in Next.js.
+•	Prompt Engineering: I worked with Gemini to design a system prompt that enforces strict JSON output, ensuring the frontend can reliably parse and display categorized feedback.
+•	Debugging & Troubleshooting: I used AI to resolve environment variable conflicts and to handle the cleaning of Markdown artifacts (backticks) from the LLM's raw text responses.
+•	Human Verification: I manually tested and verified the AI's feedback against various code snippets to ensure categories like "Bug" and "Style" were applied correctly and that no sensitive keys were exposed to the client.
+•	UI/UX: While Gemini suggested Tailwind patterns, I took help to customize the FeedbackCard and CodeEditor components to ensure the UI met the specific "Categorized Feedback" requirements of the assignment.
+•	Refinement: I iteratively tested the AI's feedback against known buggy code samples to verify that the "Bug," "Style," and "Improvement" categories were being assigned accurately.
+
